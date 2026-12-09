@@ -8,7 +8,7 @@ Hands-on Linux administration, operating system deployment, and isolated virtual
 
 | # | Project / Environment | Focus Area | Platform / Tools | Folder |
 | :- | :--- | :--- | :--- | :--- |
-| 01 | [Kali Linux Security Environment](./Kali_Linux) | Penetration Testing OS Deployment & Setup | VirtualBox / VMware, Kali Linux, Bash CLI | [Kali_Linux](./Kali_Linux) |
+| 01 | [Kali Purple Cybersecurity Lab (VMware Fusion)](./01-kali-purple-vmware-lab) | Security OS Deployment & Virtual Sandbox | VMware Fusion 26H1, Kali Purple ARM64, Bash CLI | [01-kali-purple-vmware-lab](./01-kali-purple-vmware-lab) |
 | 02 | Ubuntu Server & Workstation Lab *(Planned)* | Linux System Administration & Hardening | Ubuntu LTS, SSH, UFW, Systemd | — |
 | 03 | Isolated Malware & Traffic Analysis Sandbox *(Planned)* | Host-Only Virtual Networking & Containment | Virtualization Hypervisor, NAT/Host-Only Networks | — |
 
