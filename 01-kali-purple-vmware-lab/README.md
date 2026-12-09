@@ -1,105 +1,3 @@
-ElmerCIBS
-linux-labs-and-sandboxes
-Repository navigation
-Code
-Issues
-Pull requests
-Actions
-Projects
-Wiki
-Security and quality
-Insights
-Settings
-Files
-Go to file
-t
-T
-Kali_Linux
-README.md
-kali-desktop.png
-README.md
-linux-labs-and-sandboxes/Kali_Linux
-/
-README.md
-in
-main
-
-Edit
-
-Preview
-Indent mode
-
-Spaces
-Indent size
-
-2
-Line wrap mode
-
-Soft wrap
-Editing README.md file contents
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
 # VMware Fusion + Kali Purple Cybersecurity Lab
 
 **Virtualization & Security Sandbox Deployment**  
@@ -163,7 +61,37 @@ Designed to bridge both defensive (**Blue Team / SOC**) and offensive (**Red Tea
   - **Network:** NAT mode (`Share with my Mac`) for outbound connectivity and host-level isolation
 
 ### Step 4: OS Installation & Tool Selection
-Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
-No file chosen
-Attach files by dragging & dropping, selecting or pasting them.
-File successfully deleted.
+- Completed the graphical installation wizard, configuring hostname, non-root administrative user credentials, and timezone.
+- Selected the following metapackages during software selection:
+  - **Desktop Environment:** `XFCE` (lightweight and responsive in virtualized environments)
+  - **Security Toolsets:** `Top 10 Security Tools`, `Recommended Kali Tools`, and defensive **Kali Purple** components
+
+### Step 5: Post-Installation Hardening & Baseline Snapshot
+After first boot, updated the system repositories, upgraded installed packages, and verified guest integration:
+
+```bash
+sudo apt update && sudo apt full-upgrade -y
+```
+
+- Verified network connectivity (`ip a`, `ping`) over the VMware NAT interface.
+- Created a clean **Baseline Snapshot** (`Clean-Install-Baseline`) in VMware Fusion so the lab can be restored immediately after testing or malware/traffic exercises.
+
+---
+
+## Skills & Competencies Demonstrated
+
+- **Desktop Virtualization:** Provisioning ARM64 guest VMs on Apple Silicon, tuning vCPU/RAM/storage resources, and managing VM snapshots.
+- **Network Isolation:** Configuring VMware NAT networking to balance internet access with sandbox containment.
+- **Linux Administration:** Debian/Kali partitioning, `apt` package lifecycle management, user privilege setup, and CLI administration.
+- **Security Lab Engineering:** Building a dual-purpose offensive/defensive workstation ready for SIEM, IDS, packet capture, and vulnerability assessment labs.
+
+---
+
+## Disclaimer
+
+This virtual environment is deployed strictly for authorized educational labs, defensive security research, and personal skill development inside an isolated local sandbox.
+
+---
+
+**Author:** Elmer C.  
+**GitHub:** [ElmerCIBS](https://github.com/ElmerCIBS)
